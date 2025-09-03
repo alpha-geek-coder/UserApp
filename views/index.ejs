@@ -1,0 +1,19 @@
+<!-- index.ejs -->
+<html>
+    <%- include('./partials/head', {title}) %>
+  <body>
+    <%- include('./partials/navbar') %>
+
+    <h2>All Users</h2>
+    <% if(users.length > 0) { %>
+        <% users.forEach((user)  => { %>
+            <a class="single" href="/user/<%= user.id %>">
+                <h3 class="title"><%= user.username%></h3>
+            </a>
+        <% })%>
+    <% } else { %>
+        <p>There are no users to display.</p>
+    <% } %>
+
+  </body>
+</html>

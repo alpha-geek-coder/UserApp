@@ -1,0 +1,15 @@
+<html lang="en">
+
+<%- include('./partials/head', {title}) %>
+  <body>
+    <%- include('./partials/navbar') %>
+    <div class="create-blog content">
+    <form action="/user/new" method="POST">
+      <label for="username">User:</label>
+      <input type="text" id="user" name="username" required>
+      <button>Submit</button>
+    </form>
+
+</div>
+</body>
+</html>
